@@ -3,12 +3,12 @@ from email.mime.text import MIMEText
 from email.mime.multipart import MIMEMultipart
 
 
-usuario = "dessantos@romi.com"
-senha = "DI390698di"
+usuario = "usuario@empresa.com"
+senha = "password"
 
 destinatarios = [
-    "dessantos@romi.com",
-    "diegoedusantos1205@gmail.com"
+    "exemple@gmail.com",
+    "exemple1@hotmail.com"
 ]
 
 msg = MIMEMultipart()
