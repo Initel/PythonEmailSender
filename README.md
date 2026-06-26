@@ -155,7 +155,6 @@ Este projeto pode ser utilizado para:
 - [ ] Templates de e-mail
 - [ ] Logs de envio
 - [ ] Integração com Microsoft Graph API
-- [ ] Interface gráfica
 
 ---
 
